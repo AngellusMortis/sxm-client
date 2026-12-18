@@ -1,5 +1,9 @@
 # sxm-client
 
+## Merged into [sxm-player](https://github.com/AngellusMortis/sxm-player)
+
+This project has been merged into sxm-player. They are no longer standalone projects.
+
 [![CI Status][ci-badge]][ci-url]
 
 [ci-badge]: https://github.com/AngellusMortis/sxm-client/actions/workflows/ci.yml/badge.svg
